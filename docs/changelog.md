@@ -7,6 +7,13 @@ Release notes for ggCON, newest first.
 
 ---
 
+## 0.15.4 — December 3, 2026
+
+### Fixes
+- **Private messages work again on the latest SCUM update.** Since SCUM 1.3.6.4 (the Christmas Update) ggCON could not send private messages: direct messages from the panel or the API, slash command and plugin replies, and Discord bot whispers were all refused. They are delivered again on servers running SCUM 1.3.6.4.
+
+---
+
 ## 0.15.3 — November 12, 2026
 
 ### Improvements
